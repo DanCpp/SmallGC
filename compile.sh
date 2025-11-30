@@ -1,0 +1,1 @@
+clang -Wall -std=c23 -o main main.c gc.c
